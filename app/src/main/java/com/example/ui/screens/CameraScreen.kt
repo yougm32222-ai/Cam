@@ -428,6 +428,8 @@ fun CameraScreen(
             maxSensorMpLabel = queryMaxSensorMpLabel(boundCamera)
             runCatching { boundCamera.cameraControl.enableTorch(settings.flashMode == CaptureFlashMode.TORCH) }
             runCatching { boundCamera.cameraControl.setZoomRatio(zoomRatio.coerceIn(hwMinZoom, maxHardwareZoom)) }
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
         } catch (e: Exception) {
             Log.e(TAG, "Camera bind failed", e)
             cameraBindError = "الكاميرا غير متاحة على هذا الجهاز حالياً"
