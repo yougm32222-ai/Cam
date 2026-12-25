@@ -1,0 +1,6 @@
+{
+  "name": "نور كام",
+  "description": "تطبيق كاميرا احترافي بفلاتر فنتج، تصوير النجوم بتجميع الصور، لايف فوتو، HD، وتعديل ذكي للصور بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">نور كام</string>
+
+    <!-- Navigation -->
+    <string name="nav_camera">الكاميرا</string>
+    <string name="nav_astro">النجوم</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_gallery">المعرض</string>
+
+    <!-- Camera Controls & Modes -->
+    <string name="camera_permission_title">فعّل الكاميرا لبدء التصوير</string>
+    <string name="camera_permission_desc">يحتاج نور كام لإذن الكاميرا لتصوير صور عالية الدقة وفلاتر فنتج ولايف فوتو والنجوم.</string>
+    <string name="camera_permission_button">السماح بالكاميرا</string>
+    <string name="camera_open_studio_hint">أو جرّب الاستوديو فوراً</string>
+    <string name="mode_photo">صورة</string>
+    <string name="mode_vintage">فنتج</string>
+    <string name="mode_live">لايف</string>
+    <string name="mode_hd">HD</string>
+    <string name="mode_hdr">HDR</string>
+    <string name="mode_macro">ماكرو</string>
+    <string name="mode_astro">نجوم</string>
+    <string name="capture_photo_desc">التقاط صورة</string>
+    <string name="switch_camera_desc">تبديل الكاميرا</string>
+    <string name="open_gallery_desc">فتح المعرض</string>
+    <string name="toggle_flash_desc">تبديل الفلاش</string>
+    <string name="toggle_grid_desc">تبديل الشبكة</string>
+    <string name="toggle_timer_desc">المؤقت</string>
+    <string name="toggle_filters_desc">الفلاتر الفنتج</string>
+    <string name="toggle_settings_desc">الإعدادات</string>
+    <string name="honor_badge">X6c Pro</string>
+
+    <!-- Astro -->
+    <string name="astro_title">تصوير النجوم</string>
+    <string name="astro_subtitle">تجميع عدة لقطات لتقليل التشويش وإظهار المجرة</string>
+    <string name="astro_mode_mean">تقليل الضوضاء</string>
+    <string name="astro_mode_trails">مسار النجوم</string>
+    <string name="astro_mode_sky">تعزيز المجرة</string>
+    <string name="astro_pick_photos">دمج صور من المعرض</string>
+    <string name="astro_start_capture">ابدأ التجميع الحي</string>
+    <string name="astro_stop_capture">إيقاف</string>
+    <string name="astro_save_result">حفظ في المعرض</string>
+    <string name="astro_edit_in_studio">تعديل في الاستوديو</string>
+
+    <!-- Studio -->
+    <string name="studio_title">استوديو التعديل</string>
+    <string name="studio_smart_ai">تعديل ذكي AI</string>
+    <string name="studio_pick_photo">اختيار صورة</string>
+    <string name="studio_save">حفظ</string>
+    <string name="studio_reset">إعادة ضبط</string>
+    <string name="studio_save_preset">حفظ وصفة</string>
+    <string name="studio_before">قبل</string>
+    <string name="studio_after">بعد</string>
+    <string name="studio_tab_presets">فنتج</string>
+    <string name="studio_tab_light">الإضاءة</string>
+    <string name="studio_tab_color">الألوان</string>
+    <string name="studio_tab_detail">التفاصيل</string>
+    <string name="studio_tab_film">الفيلم</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">المعرض والوصفات</string>
+    <string name="gallery_tab_photos">الصور</string>
+    <string name="gallery_tab_presets">الوصفات</string>
+    <string name="gallery_empty_title">لا توجد صور ملتقطة بعد</string>
+    <string name="gallery_empty_desc">ابدأ بالتصوير من تبويب الكاميرا أو اجمع لقطات نجوم جديدة لتظهر هنا.</string>
+    <string name="delete_desc">حذف</string>
+    <string name="edit_desc">تعديل</string>
+    <string name="share_desc">مشاركة</string>
+    <string name="save_success">تم حفظ الصورة في المعرض</string>
+    <string name="live_hold_hint">اضغط مطولاً لتشغيل لايف فوتو</string>
+</resources>
